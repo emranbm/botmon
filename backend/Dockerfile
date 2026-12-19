@@ -1,4 +1,4 @@
-FROM python:3.8.13
+FROM python:3.8.13-alpine
 
 WORKDIR /app
 RUN echo '<h1>Hello from Python</h1>' > index.html
